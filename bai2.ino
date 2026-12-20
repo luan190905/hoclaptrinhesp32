@@ -12,7 +12,7 @@ bool ledstate = false;
 int laststate = HIGH;
 void setup(){
     pinMode(LED_PIN, OUTPUT);
-    pinMODE(BUTTON_LED, PULL_UP);
+    pinMode(BUTTON_LED, PULL_UP);
 }
 void loop(){
     int docnutbam = digitalRead(BUTTION_LED);
